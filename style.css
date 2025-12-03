@@ -1,0 +1,124 @@
+
+body {
+	font-family: Arial, sans-serif;
+	background:#fbe9e9;
+	margin:0;
+	padding:0;
+}
+
+header {
+	font-family: 'Georgia', sans-serif;
+	font-size: 50px;
+	text-align: center;
+	color:#3a5017;
+	text-shadow: 3px 4px 0 #b9dca9;
+}
+
+nav {
+	background:#fc9fb1;
+	padding:10px;
+	text-align:center;
+}
+
+nav a {
+	color:white;
+	margin: 0 15px;
+	text-decoration:none;
+	font-weight:bold;
+}
+
+nav a:hover {
+	color:#74a12e;
+}
+
+.green-text {
+	color: #74a12e;
+}
+
+.pink-text {
+	color: #fc9fb1;
+}
+
+.container {
+	text-align:center;
+	width:85%;
+	margin:auto;
+	padding:20px;
+	background:white;
+	margin-top:20px;
+	border-radius:15px;
+	box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer {
+	text-align:center;
+	padding:15px;
+	background:#b9dca9;
+	color:#74a12e;
+	margin-top:30px;
+}
+
+img {
+	border-radius:10px;
+}
+
+.gallery {
+	display:grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap:15px;
+}
+
+.card {
+	font-family: Copperplate, monospace;
+	color: #3a5017;
+	padding:25px;
+	background:#b9dca9;
+	border-radius:15px;
+	text-align:center;
+}
+
+.dashed {
+	border: 2px dashed #3a5017;
+	padding: 20px;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+.row {
+	display: -ms-flexbox; /* IE 10 */
+	display: flex;
+	-ms-flex-wrap: wrap; /* IE 10 */
+	flex-wrap: wrap;
+	padding: 0 4px;
+}
+
+.column {
+	-ms-flex: 50%; /* IE 10 */
+	flex: 50%;
+	padding: 0 4px;
+}
+
+.column img {
+	margin-top: 8px;
+	vertical-align: middle;
+}
+
+.btn {
+	border: none;
+	outline: none;
+	padding: 10px 16px;
+	background-color: #b9dca9;
+	cursor: pointer;
+	font-size: 18px;
+}
+
+.btn:hover {
+	background-color: #ddd;
+}
+
+.btn.active {
+	background-color: #fc9fb1;
+	color: white;
+}
